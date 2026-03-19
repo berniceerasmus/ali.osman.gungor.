@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Level 3 · Daily English — Ali Osman</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#221a10;--cream:#fdf7ef;--warm:#efe3ce;--warm2:#e4d4b8;
+  --caramel:#c8893a;--caramel-l:#e8b56a;--caramel-pale:#f6e4c0;
+  --green:#3d7a52;--green-pale:#d0ecda;
+  --red:#b84040;--red-pale:#f7d4d4;
+  --blue:#2f6fa0;--blue-pale:#d2e8f8;
+  --shadow:0 2px 24px rgba(30,18,6,.10);
+  --r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);background-image:radial-gradient(ellipse 60% 40% at 15% 5%,#f6e4c0 0%,transparent 55%),radial-gradient(ellipse 50% 50% at 85% 95%,#ecd8b8 0%,transparent 55%);min-height:100vh;color:var(--ink);}
+
+/* STICKY NAV */
+.snav{position:sticky;top:0;z-index:100;background:rgba(253,247,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--warm2);padding:11px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.snav-brand{font-family:'Fraunces',serif;font-size:.95rem;font-weight:700;color:var(--caramel);white-space:nowrap;}
+.snav-pw{flex:1;max-width:360px;}
+.snav-row{display:flex;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#9a8060;margin-bottom:5px;}
+.snav-track{height:6px;background:var(--warm);border-radius:999px;overflow:hidden;}
+.snav-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--caramel),var(--caramel-l));border-radius:999px;transition:width .7s cubic-bezier(.34,1.56,.64,1);}
+.snav-pts{background:var(--caramel-pale);border:1.5px solid rgba(200,137,58,.25);border-radius:11px;padding:5px 13px;font-size:11px;font-weight:800;color:var(--caramel);white-space:nowrap;}
+
+/* PAGE */
+.page{max-width:720px;margin:0 auto;padding:36px 16px 80px;}
+
+/* HERO */
+.hero{text-align:center;margin-bottom:44px;animation:fadeDown .7s ease both;}
+.badge{display:inline-block;background:var(--caramel);color:white;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 16px;border-radius:20px;margin-bottom:14px;}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(2.1rem,7vw,3.3rem);font-weight:700;line-height:1.08;color:var(--ink);}
+.hero h1 em{font-style:normal;color:var(--caramel);}
+.hero-sub{margin-top:10px;font-size:13px;color:#9a8060;line-height:1.6;}
+.hero-sub strong{color:var(--ink);}
+.hero-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:16px;}
+.hchip{padding:4px 13px;background:white;border:1.5px solid var(--warm2);border-radius:20px;font-size:11px;font-weight:600;color:#7a6040;}
+
+/* SECTION DIVIDER */
+.sec{display:flex;align-items:center;gap:14px;margin:44px 0 18px;animation:fadeUp .5s ease both;}
+.sec-line{flex:1;height:1px;background:var(--warm2);}
+.sec-text{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#b09060;white-space:nowrap;display:flex;align-items:center;gap:7px;}
+.sec-num{width:21px;height:21px;border-radius:50%;background:var(--caramel);color:white;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+
+/* CARD */
+.card{background:white;border-radius:var(--r);padding:26px;margin-bottom:16px;box-shadow:var(--shadow);border:1px solid rgba(200,137,58,.1);animation:fadeUp .5s ease both;}
+.card-hd{display:flex;align-items:flex-start;gap:12px;margin-bottom:20px;}
+.card-icon{width:40px;height:40px;border-radius:11px;background:var(--caramel-pale);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0;border:1px solid rgba(200,137,58,.2);}
+.card-title{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;color:var(--ink);}
+.card-sub{font-size:12px;color:#9a8060;margin-top:3px;}
+
+/* GRAMMAR */
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;}
+.g-pill{background:var(--caramel-pale);border-radius:12px;padding:13px 15px;border:1px solid rgba(200,137,58,.18);}
+.g-pill .lbl{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--caramel);margin-bottom:4px;}
+.g-pill .val{font-family:'Fraunces',serif;font-size:.95rem;color:var(--ink);}
+.g-pill .hint{font-size:11px;color:#9a8060;margin-top:3px;}
+.g-ex{background:var(--warm);border-radius:12px;padding:12px 15px;font-style:italic;font-family:'Fraunces',serif;color:#5c4530;font-size:.91rem;border-left:3px solid var(--caramel);line-height:1.75;margin-bottom:8px;}
+.g-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.86rem;}
+.g-table th{background:var(--caramel-pale);padding:8px 12px;text-align:left;font-weight:700;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--caramel);}
+.g-table td{padding:10px 12px;border-bottom:1px solid var(--warm);}
+.g-table tr:last-child td{border-bottom:none;}
+.g-table .en{font-family:'Fraunces',serif;}
+.g-table .tr{color:#9a8060;font-size:.82rem;}
+.tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:10px;font-weight:700;}
+.t-pos{background:var(--green-pale);color:var(--green);}
+.t-neg{background:var(--red-pale);color:var(--red);}
+.t-q{background:var(--blue-pale);color:var(--blue);}
+.t-must{background:var(--caramel-pale);color:var(--caramel);}
+
+/* VOCAB FLIP */
+.vocab-note{font-size:12px;color:#9a8060;margin-bottom:13px;display:flex;align-items:center;gap:5px;}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:11px;}
+.flip{height:112px;perspective:700px;cursor:pointer;}
+.flip-inner{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.4,.2,.2,1);}
+.flip.on .flip-inner{transform:rotateY(180deg);}
+.flip-f,.flip-b{position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center;border:2px solid rgba(200,137,58,.2);}
+.flip-f{background:var(--caramel-pale);}
+.flip-b{background:var(--green-pale);transform:rotateY(180deg);border-color:rgba(61,122,82,.25);}
+.f-word{font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:var(--ink);}
+.f-pos{font-size:10px;color:#b09060;margin-top:4px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;}
+.f-tr{font-size:.92rem;font-weight:700;color:var(--green);}
+.f-eg{font-size:11px;color:#4a7a5c;margin-top:5px;font-style:italic;}
+.vbar{margin-top:15px;display:flex;align-items:center;gap:10px;font-size:12px;color:#9a8060;font-weight:600;}
+.vbar-track{flex:1;height:5px;background:var(--warm);border-radius:999px;overflow:hidden;}
+.vbar-fill{height:100%;width:0%;background:var(--green);border-radius:999px;transition:width .4s ease;}
+
+/* Q SHARED */
+.q-block{margin-bottom:22px;}
+.q-block:last-child{margin-bottom:0;}
+.q-num{display:inline-flex;align-items:center;gap:6px;background:var(--caramel-pale);border:1.5px solid rgba(200,137,58,.3);border-radius:20px;padding:3px 12px;font-size:11px;font-weight:700;color:var(--caramel);margin-bottom:9px;}
+.q-text{font-size:.97rem;line-height:1.6;margin-bottom:11px;}
+.q-div{height:1px;background:var(--warm);margin:20px 0;}
+
+/* MC */
+.choices{display:flex;flex-direction:column;gap:8px;}
+.ch{display:flex;align-items:center;gap:11px;padding:11px 15px;border:2px solid var(--warm);border-radius:13px;background:white;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.88rem;color:var(--ink);transition:all .2s;text-align:left;}
+.ch:hover:not([disabled]){border-color:var(--caramel);background:var(--caramel-pale);}
+.ch.correct{border-color:var(--green);background:var(--green-pale);color:var(--green);}
+.ch.wrong{border-color:var(--red);background:var(--red-pale);color:var(--red);}
+.ch-l{width:25px;height:25px;border-radius:7px;background:var(--warm);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:11px;flex-shrink:0;transition:background .2s;}
+.correct .ch-l{background:var(--green);color:white;}
+.wrong .ch-l{background:var(--red);color:white;}
+.q-fb{margin-top:10px;font-size:12px;font-weight:600;min-height:17px;line-height:1.5;}
+.q-fb.ok{color:var(--green);}
+.q-fb.no{color:var(--red);}
+
+/* FILL */
+.fill-sent{font-size:1.03rem;font-family:'Fraunces',serif;margin-bottom:11px;line-height:1.75;color:#3c2e18;}
+.fill-row{display:flex;gap:9px;align-items:center;flex-wrap:wrap;}
+.fill-in{flex:1;min-width:155px;padding:10px 14px;border:2px solid var(--warm);border-radius:12px;font-family:'DM Sans',sans-serif;font-size:.92rem;color:var(--ink);background:var(--cream);outline:none;transition:border-color .2s,background .2s;}
+.fill-in:focus{border-color:var(--caramel);background:white;}
+.fill-in.correct{border-color:var(--green);background:var(--green-pale);}
+.fill-in.wrong{border-color:var(--red);background:var(--red-pale);}
+.fill-res{font-size:12px;font-weight:600;margin-top:8px;min-height:17px;}
+.fill-res.ok{color:var(--green);}
+.fill-res.no{color:var(--red);}
+
+/* TRUE/FALSE */
+.tf-row{display:flex;align-items:flex-start;gap:13px;margin-bottom:11px;padding:13px 15px;background:var(--cream);border-radius:14px;border:1.5px solid var(--warm);}
+.tf-row:last-child{margin-bottom:0;}
+.tf-sent{flex:1;font-size:.9rem;line-height:1.55;}
+.tf-sent em{font-style:normal;font-family:'Fraunces',serif;font-size:.96rem;color:#3c2e18;display:block;margin-bottom:4px;}
+.tf-sent small{font-size:11px;color:#9a8060;}
+.tf-btns{display:flex;gap:6px;flex-shrink:0;}
+.tf-btn{padding:7px 12px;border-radius:9px;border:2px solid var(--warm);background:white;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:700;transition:all .18s;}
+.tf-btn.t-btn:hover:not([disabled]){background:var(--green-pale);border-color:var(--green);color:var(--green);}
+.tf-btn.f-btn:hover:not([disabled]){background:var(--red-pale);border-color:var(--red);color:var(--red);}
+.tf-btn.correct{background:var(--green-pale);border-color:var(--green);color:var(--green);}
+.tf-btn.wrong{background:var(--red-pale);border-color:var(--red);color:var(--red);}
+.tf-note{font-size:11px;color:#9a8060;margin-top:5px;min-height:15px;}
+
+/* DRAG & DROP */
+.dd-block{margin-bottom:24px;}
+.dd-block:last-child{margin-bottom:0;}
+.dd-lbl{font-size:12px;font-weight:700;color:#7a6040;margin-bottom:9px;}
+.wbank{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:11px;min-height:44px;}
+.wtile{padding:7px 13px;background:var(--caramel-pale);border:2px solid rgba(200,137,58,.3);border-radius:10px;cursor:pointer;font-weight:600;font-size:.86rem;user-select:none;transition:all .18s;}
+.wtile:hover{background:var(--caramel);color:white;border-color:var(--caramel);transform:translateY(-2px);}
+.wtile.used{opacity:.3;cursor:default;pointer-events:none;}
+.dz{min-height:52px;padding:10px 13px;border:2px dashed #d4c4a0;border-radius:14px;display:flex;flex-wrap:wrap;gap:7px;align-items:center;transition:border-color .2s,background .2s;background:var(--cream);}
+.dz-ph{color:#b0a080;font-size:12px;font-style:italic;pointer-events:none;}
+.dz.ok-z{border-color:var(--green);background:var(--green-pale);}
+.dz.no-z{border-color:var(--red);background:var(--red-pale);}
+.pw{padding:5px 11px;background:white;border:2px solid var(--caramel);border-radius:9px;font-weight:600;font-size:.86rem;cursor:pointer;transition:all .15s;}
+.pw:hover{background:var(--red-pale);border-color:var(--red);}
+.dd-acts{display:flex;gap:8px;margin-top:11px;flex-wrap:wrap;}
+.dd-fb{margin-top:9px;font-size:12px;font-weight:600;min-height:17px;}
+.dd-fb.ok{color:var(--green);}
+.dd-fb.no{color:var(--red);}
+
+/* MATCHING */
+.match-inst{font-size:12px;color:#9a8060;margin-bottom:13px;}
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.match-col{display:flex;flex-direction:column;gap:7px;}
+.match-col-lbl{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#b09060;margin-bottom:3px;}
+.mi{padding:11px 13px;border-radius:12px;border:2px solid var(--warm);background:white;cursor:pointer;font-size:.88rem;transition:all .2s;user-select:none;}
+.mi:hover:not(.matched){border-color:var(--caramel);background:var(--caramel-pale);}
+.mi.sel{border-color:var(--caramel);background:var(--caramel-pale);font-weight:700;}
+.mi.matched{border-color:var(--green);background:var(--green-pale);color:var(--green);font-weight:700;cursor:default;}
+.mi.flash-no{border-color:var(--red);background:var(--red-pale);}
+.mi .m-en{font-family:'Fraunces',serif;font-size:.96rem;}
+.mi .m-tr{font-size:.88rem;color:var(--green);font-weight:600;}
+.match-fb{margin-top:13px;font-size:12px;font-weight:600;min-height:17px;}
+.match-fb.ok{color:var(--green);}
+.match-prog{font-size:12px;color:#9a8060;margin-top:6px;}
+
+/* READING */
+.passage{background:var(--cream);border-radius:14px;padding:17px 19px;border-left:4px solid var(--caramel);font-family:'Fraunces',serif;font-size:.94rem;line-height:1.9;color:#3c2a14;margin-bottom:19px;}
+.passage strong{color:var(--caramel);}
+.passage .pname{font-weight:700;font-style:italic;}
+
+/* WRITING */
+.w-prompt{background:var(--caramel-pale);border-radius:14px;padding:15px 17px;margin-bottom:13px;border-left:4px solid var(--caramel);font-size:.93rem;line-height:1.7;}
+.w-prompt strong{color:var(--caramel);}
+.w-area{width:100%;padding:13px 15px;border:2px solid var(--warm);border-radius:14px;font-family:'DM Sans',sans-serif;font-size:.93rem;color:var(--ink);background:var(--cream);outline:none;resize:vertical;min-height:130px;transition:border-color .2s;line-height:1.65;}
+.w-area:focus{border-color:var(--caramel);background:white;}
+.w-meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px;}
+.w-wc{font-size:12px;color:#9a8060;font-weight:600;}
+.w-wc span{color:var(--caramel);}
+.wchips{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px;}
+.wchip{padding:5px 12px;background:var(--warm);border-radius:20px;font-size:11px;color:#6a5030;border:1px solid #e0d0b0;cursor:pointer;transition:all .15s;font-weight:600;}
+.wchip:hover{background:var(--caramel-pale);color:var(--ink);}
+.w-fb{margin-top:10px;font-size:12px;font-weight:600;min-height:17px;}
+.w-fb.ok{color:var(--green);}
+.w-fb.no{color:var(--red);}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:5px;padding:10px 19px;border:none;border-radius:11px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.86rem;font-weight:700;transition:all .2s;}
+.btn-p{background:var(--caramel);color:white;}
+.btn-p:hover{background:#a86c1c;transform:translateY(-1px);box-shadow:0 4px 14px rgba(200,137,58,.4);}
+.btn-g{background:var(--warm);color:var(--ink);}
+.btn-g:hover{background:var(--caramel-pale);}
+
+/* FINISH */
+.fin{text-align:center;padding:28px 0 8px;animation:fadeUp .5s .5s ease both;}
+.btn-fin{padding:15px 46px;font-size:.98rem;border-radius:17px;background:linear-gradient(135deg,var(--caramel),#a06018);color:white;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-weight:700;transition:all .2s;box-shadow:0 4px 24px rgba(200,137,58,.35);letter-spacing:.02em;}
+.btn-fin:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(200,137,58,.45);}
+
+/* RESULT */
+.result{display:none;background:white;border-radius:var(--r);padding:42px 26px;text-align:center;box-shadow:var(--shadow);margin-top:24px;border:1px solid rgba(200,137,58,.12);animation:popIn .4s cubic-bezier(.34,1.56,.64,1) both;}
+.result.show{display:block;}
+.r-emoji{font-size:3.3rem;margin-bottom:13px;}
+.r-title{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--ink);margin-bottom:8px;}
+.r-stars{font-size:1.9rem;margin:15px 0;letter-spacing:6px;}
+.r-score{font-size:.97rem;color:#8a7050;margin-bottom:5px;}
+.r-detail{font-size:.85rem;color:#9a8060;margin-top:6px;}
+.r-detail b{color:var(--caramel);}
+.r-bd{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin-top:20px;}
+.r-bk{background:var(--cream);border-radius:12px;padding:12px 10px;text-align:center;border:1px solid var(--warm);}
+.r-bk-n{font-family:'Fraunces',serif;font-size:1.35rem;font-weight:700;color:var(--caramel);}
+.r-bk-l{font-size:10px;color:#9a8060;margin-top:3px;font-weight:600;}
+
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes popIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.shake{animation:shk .45s ease;}
+@keyframes shk{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+
+@media(max-width:500px){
+  .g-grid{grid-template-columns:1fr;}
+  .match-grid{grid-template-columns:1fr;}
+  .r-bd{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+
+<!-- STICKY NAV -->
+<div class="snav">
+  <div class="snav-brand">✦ Daily English</div>
+  <div class="snav-pw">
+    <div class="snav-row"><span>Progress</span><span id="navTxt">0 / 28</span></div>
+    <div class="snav-track"><div class="snav-fill" id="navBar"></div></div>
+  </div>
+  <div class="snav-pts" id="navPts">0 pts</div>
+</div>
+
+<div class="page">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">Level 3 · Present Simple &amp; Have To</div>
+  <h1>Daily <em>English</em> Lesson</h1>
+  <p class="hero-sub"><strong>Ali Osman Güngör</strong> &nbsp;·&nbsp; 🤎 Made with love by Teacher Benny</p>
+  <div class="hero-chips">
+    <span class="hchip">📖 Grammar</span>
+    <span class="hchip">🔤 8 Vocab Cards</span>
+    <span class="hchip">✏️ 7 MC Questions</span>
+    <span class="hchip">🖊️ 6 Fill-in-Blank</span>
+    <span class="hchip">✅ 5 True/False</span>
+    <span class="hchip">🧩 4 Sentence Builders</span>
+    <span class="hchip">🔗 7 Pair Matching</span>
+    <span class="hchip">📰 4 Reading Qs</span>
+    <span class="hchip">✍️ Writing Task</span>
+  </div>
+</div>
+
+<!-- ═══ S1: GRAMMAR ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">1</div>Grammar Focus</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.1s">
+  <div class="card-hd">
+    <div class="card-icon">📖</div>
+    <div><div class="card-title">Present Simple + Have To</div><div class="card-sub">Bugünkü gramer kurallarını incele — ödevden önce oku!</div></div>
+  </div>
+  <div class="g-grid">
+    <div class="g-pill"><div class="lbl">I / You / We / They</div><div class="val">Base form verb</div><div class="hint">I work · They attend</div></div>
+    <div class="g-pill"><div class="lbl">He / She / It → +s</div><div class="val">3rd person singular</div><div class="hint">She works · He goes</div></div>
+    <div class="g-pill"><div class="lbl">Soru — Question</div><div class="val">Do / Does + subject</div><div class="hint">Does she work? ✓</div></div>
+    <div class="g-pill"><div class="lbl">Olumsuz — Negative</div><div class="val">Don't / Doesn't</div><div class="hint">He doesn't go. ✓</div></div>
+    <div class="g-pill"><div class="lbl">Zorunluluk — Must</div><div class="val">Have to / Has to</div><div class="hint">She has to submit.</div></div>
+    <div class="g-pill"><div class="lbl">Sıklık — Frequency</div><div class="val">Always → Never</div><div class="hint">usually · often · sometimes</div></div>
+  </div>
+  <table class="g-table">
+    <tr><th>English Sentence</th><th>Türkçe</th><th>Type</th></tr>
+    <tr><td class="en">She <strong>works</strong> at the hospital.</td><td class="tr">Hastanede çalışıyor.</td><td><span class="tag t-pos">+</span></td></tr>
+    <tr><td class="en">He <strong>doesn't</strong> work on Sundays.</td><td class="tr">Pazar günleri çalışmıyor.</td><td><span class="tag t-neg">−</span></td></tr>
+    <tr><td class="en"><strong>Does</strong> she have to go?</td><td class="tr">Gitmek zorunda mı?</td><td><span class="tag t-q">?</span></td></tr>
+    <tr><td class="en">They <strong>always</strong> attend meetings.</td><td class="tr">Her zaman toplantıya katılıyorlar.</td><td><span class="tag t-pos">+</span></td></tr>
+    <tr><td class="en">She <strong>has to</strong> submit a report.</td><td class="tr">Rapor teslim etmek zorunda.</td><td><span class="tag t-must">must</span></td></tr>
+    <tr><td class="en"><strong>Do</strong> they have to work overtime?</td><td class="tr">Fazla mesai yapmak zorundalar mı?</td><td><span class="tag t-q">?</span></td></tr>
+  </table>
+  <div class="g-ex" style="margin-top:15px">"She <strong>has to</strong> work. <strong>Does</strong> she work every day? She <strong>doesn't</strong> work on Sundays."</div>
+  <div class="g-ex">"They <strong>always have to</strong> attend Monday meetings. <strong>Do</strong> they enjoy it? No, they <strong>don't</strong>."</div>
+</div>
+
+<!-- ═══ S2: VOCABULARY ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">2</div>Vocabulary — Flip Cards</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.15s">
+  <div class="card-hd">
+    <div class="card-icon">🔤</div>
+    <div><div class="card-title">Key Words (8 cards)</div><div class="card-sub">Her karta tıkla — Türkçesini ve örnek cümleyi gör</div></div>
+  </div>
+  <p class="vocab-note">👆 Tap each card to reveal its meaning</p>
+  <div class="vocab-grid">
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">attend</div><div class="f-pos">verb</div></div><div class="flip-b"><div class="f-tr">katılmak</div><div class="f-eg">"attend the meeting"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">deadline</div><div class="f-pos">noun</div></div><div class="flip-b"><div class="f-tr">son teslim tarihi</div><div class="f-eg">"miss the deadline"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">report</div><div class="f-pos">n / v</div></div><div class="flip-b"><div class="f-tr">rapor / rapor etmek</div><div class="f-eg">"write a report"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">schedule</div><div class="f-pos">noun</div></div><div class="flip-b"><div class="f-tr">program / takvim</div><div class="f-eg">"check the schedule"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">colleague</div><div class="f-pos">noun</div></div><div class="flip-b"><div class="f-tr">iş arkadaşı</div><div class="f-eg">"talk to a colleague"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">manage</div><div class="f-pos">verb</div></div><div class="flip-b"><div class="f-tr">yönetmek</div><div class="f-eg">"manage a team"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">overtime</div><div class="f-pos">n / adv</div></div><div class="flip-b"><div class="f-tr">fazla mesai</div><div class="f-eg">"work overtime"</div></div></div></div>
+    <div class="flip" onclick="flipCard(this)"><div class="flip-inner"><div class="flip-f"><div class="f-word">submit</div><div class="f-pos">verb</div></div><div class="flip-b"><div class="f-tr">teslim etmek</div><div class="f-eg">"submit the form"</div></div></div></div>
+  </div>
+  <div class="vbar"><span id="vocabTxt">0 / 8 flipped</span><div class="vbar-track"><div class="vbar-fill" id="vbarFill"></div></div></div>
+</div>
+
+<!-- ═══ S3: MULTIPLE CHOICE ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">3</div>Multiple Choice — 7 Questions</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.18s">
+  <div class="card-hd">
+    <div class="card-icon">✏️</div>
+    <div><div class="card-title">Choose the Correct Answer</div><div class="card-sub">Doğru seçeneği seç — yanlış cevap sonrası tekrar deneyebilirsin</div></div>
+  </div>
+
+  <div class="q-block" id="mc1">
+    <div class="q-num">Q1 of 7</div>
+    <p class="q-text">She ___ to the office every morning.</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc1',this,false,'She <em>goes</em> — 3rd person singular needs +s!')"><span class="ch-l">A</span>go</button>
+      <button class="ch" onclick="checkMC('mc1',this,true,'She <em>goes</em> — 3rd person singular needs +s!')"><span class="ch-l">B</span>goes</button>
+      <button class="ch" onclick="checkMC('mc1',this,false,'She <em>goes</em> — 3rd person singular needs +s!')"><span class="ch-l">C</span>going</button>
+      <button class="ch" onclick="checkMC('mc1',this,false,'She <em>goes</em> — 3rd person singular needs +s!')"><span class="ch-l">D</span>gone</button>
+    </div>
+    <div class="q-fb" id="fb-mc1"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="mc2">
+    <div class="q-num">Q2 of 7</div>
+    <p class="q-text">___ she have to submit the report today?</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc2',this,false,'Use <em>Does</em> for he/she/it in questions!')"><span class="ch-l">A</span>Do</button>
+      <button class="ch" onclick="checkMC('mc2',this,true,'Use <em>Does</em> for he/she/it in questions!')"><span class="ch-l">B</span>Does</button>
+      <button class="ch" onclick="checkMC('mc2',this,false,'Use <em>Does</em> for he/she/it in questions!')"><span class="ch-l">C</span>Is</button>
+      <button class="ch" onclick="checkMC('mc2',this,false,'Use <em>Does</em> for he/she/it in questions!')"><span class="ch-l">D</span>Has</button>
+    </div>
+    <div class="q-fb" id="fb-mc2"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="mc3">
+    <div class="q-num">Q3 of 7</div>
+    <p class="q-text">He ___ work on weekends. (negative)</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc3',this,false,'<em>Doesn\'t</em> = he/she/it negative. <em>Don\'t</em> = I/you/we/they.')"><span class="ch-l">A</span>don't</button>
+      <button class="ch" onclick="checkMC('mc3',this,true,'<em>Doesn\'t</em> = he/she/it negative. <em>Don\'t</em> = I/you/we/they.')"><span class="ch-l">B</span>doesn't</button>
+      <button class="ch" onclick="checkMC('mc3',this,false,'<em>Doesn\'t</em> = he/she/it negative. <em>Don\'t</em> = I/you/we/they.')"><span class="ch-l">C</span>isn't</button>
+      <button class="ch" onclick="checkMC('mc3',this,false,'<em>Doesn\'t</em> = he/she/it negative. <em>Don\'t</em> = I/you/we/they.')"><span class="ch-l">D</span>haven't</button>
+    </div>
+    <div class="q-fb" id="fb-mc3"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="mc4">
+    <div class="q-num">Q4 of 7</div>
+    <p class="q-text">My manager ___ the whole department every Friday.</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc4',this,false,'<em>Manages</em> — "my manager" = he/she → +s!')"><span class="ch-l">A</span>manage</button>
+      <button class="ch" onclick="checkMC('mc4',this,true,'<em>Manages</em> — "my manager" = he/she → +s!')"><span class="ch-l">B</span>manages</button>
+      <button class="ch" onclick="checkMC('mc4',this,false,'<em>Manages</em> — "my manager" = he/she → +s!')"><span class="ch-l">C</span>managing</button>
+      <button class="ch" onclick="checkMC('mc4',this,false,'<em>Manages</em> — "my manager" = he/she → +s!')"><span class="ch-l">D</span>managed</button>
+    </div>
+    <div class="q-fb" id="fb-mc4"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="mc5">
+    <div class="q-num">Q5 of 7</div>
+    <p class="q-text">We ___ to finish the project before the deadline.</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc5',this,true,'<em>Have to</em> — "we" uses have to, not has to.')"><span class="ch-l">A</span>have to</button>
+      <button class="ch" onclick="checkMC('mc5',this,false,'<em>Have to</em> — "we" uses have to, not has to.')"><span class="ch-l">B</span>has to</button>
+      <button class="ch" onclick="checkMC('mc5',this,false,'<em>Have to</em> — "we" uses have to, not has to.')"><span class="ch-l">C</span>must to</button>
+      <button class="ch" onclick="checkMC('mc5',this,false,'<em>Have to</em> — "we" uses have to, not has to.')"><span class="ch-l">D</span>had</button>
+    </div>
+    <div class="q-fb" id="fb-mc5"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="mc6">
+    <div class="q-num">Q6 of 7</div>
+    <p class="q-text">___ they usually work overtime on Mondays?</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc6',this,true,'<em>Do</em> — "they" uses Do in questions. Does is only for he/she/it.')"><span class="ch-l">A</span>Do</button>
+      <button class="ch" onclick="checkMC('mc6',this,false,'<em>Do</em> — "they" uses Do in questions. Does is only for he/she/it.')"><span class="ch-l">B</span>Does</button>
+      <button class="ch" onclick="checkMC('mc6',this,false,'<em>Do</em> — "they" uses Do in questions. Does is only for he/she/it.')"><span class="ch-l">C</span>Are</button>
+      <button class="ch" onclick="checkMC('mc6',this,false,'<em>Do</em> — "they" uses Do in questions. Does is only for he/she/it.')"><span class="ch-l">D</span>Have</button>
+    </div>
+    <div class="q-fb" id="fb-mc6"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="mc7">
+    <div class="q-num">Q7 of 7</div>
+    <p class="q-text">Sarah ___ always ___ a detailed schedule before starting her week.</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('mc7',this,false,'Correct: Sarah <em>always prepares</em> — adverb before verb, +s for she.')"><span class="ch-l">A</span>is always / prepare</button>
+      <button class="ch" onclick="checkMC('mc7',this,true,'Correct: Sarah <em>always prepares</em> — adverb before verb, +s for she.')"><span class="ch-l">B</span>always / prepares</button>
+      <button class="ch" onclick="checkMC('mc7',this,false,'Correct: Sarah <em>always prepares</em> — adverb before verb, +s for she.')"><span class="ch-l">C</span>always / prepare</button>
+      <button class="ch" onclick="checkMC('mc7',this,false,'Correct: Sarah <em>always prepares</em> — adverb before verb, +s for she.')"><span class="ch-l">D</span>has always / preparing</button>
+    </div>
+    <div class="q-fb" id="fb-mc7"></div>
+  </div>
+</div>
+
+<!-- ═══ S4: FILL IN THE BLANK ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">4</div>Fill in the Blank — 6 Questions</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.2s">
+  <div class="card-hd">
+    <div class="card-icon">🖊️</div>
+    <div><div class="card-title">Complete the Sentences</div><div class="card-sub">Parantezdeki fiili doğru biçimiyle yaz</div></div>
+  </div>
+
+  <div class="q-block" id="fill1">
+    <div class="q-num">Q1 of 6</div>
+    <p class="fill-sent">She __________ (work) at the city hospital every day.</p>
+    <div class="fill-row">
+      <input class="fill-in" id="fi1" placeholder="Type your answer…" onkeydown="if(event.key==='Enter')checkFill('fi1',['works'],'fb-fi1','fill1')">
+      <button class="btn btn-p" onclick="checkFill('fi1',['works'],'fb-fi1','fill1')">Check ↵</button>
+      <button class="btn btn-g" onclick="resetFill('fi1','fb-fi1','fill1')">Reset</button>
+    </div>
+    <div class="fill-res" id="fb-fi1"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="fill2">
+    <div class="q-num">Q2 of 6</div>
+    <p class="fill-sent">He __________ (not / go) to the gym on Sundays.</p>
+    <div class="fill-row">
+      <input class="fill-in" id="fi2" placeholder="Type your answer…" onkeydown="if(event.key==='Enter')checkFill('fi2',[&quot;doesn't go&quot;,'does not go'],'fb-fi2','fill2')">
+      <button class="btn btn-p" onclick="checkFill('fi2',[&quot;doesn't go&quot;,'does not go'],'fb-fi2','fill2')">Check ↵</button>
+      <button class="btn btn-g" onclick="resetFill('fi2','fb-fi2','fill2')">Reset</button>
+    </div>
+    <div class="fill-res" id="fb-fi2"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="fill3">
+    <div class="q-num">Q3 of 6</div>
+    <p class="fill-sent">My colleague always __________ (attend) the Monday briefing.</p>
+    <div class="fill-row">
+      <input class="fill-in" id="fi3" placeholder="Type your answer…" onkeydown="if(event.key==='Enter')checkFill('fi3',['attends'],'fb-fi3','fill3')">
+      <button class="btn btn-p" onclick="checkFill('fi3',['attends'],'fb-fi3','fill3')">Check ↵</button>
+      <button class="btn btn-g" onclick="resetFill('fi3','fb-fi3','fill3')">Reset</button>
+    </div>
+    <div class="fill-res" id="fb-fi3"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="fill4">
+    <div class="q-num">Q4 of 6</div>
+    <p class="fill-sent">She __________ (have to) submit the project by Friday.</p>
+    <div class="fill-row">
+      <input class="fill-in" id="fi4" placeholder="Type your answer…" onkeydown="if(event.key==='Enter')checkFill('fi4',['has to'],'fb-fi4','fill4')">
+      <button class="btn btn-p" onclick="checkFill('fi4',['has to'],'fb-fi4','fill4')">Check ↵</button>
+      <button class="btn btn-g" onclick="resetFill('fi4','fb-fi4','fill4')">Reset</button>
+    </div>
+    <div class="fill-res" id="fb-fi4"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="fill5">
+    <div class="q-num">Q5 of 6</div>
+    <p class="fill-sent">We __________ (not / work) on national holidays.</p>
+    <div class="fill-row">
+      <input class="fill-in" id="fi5" placeholder="Type your answer…" onkeydown="if(event.key==='Enter')checkFill('fi5',[&quot;don't work&quot;,'do not work'],'fb-fi5','fill5')">
+      <button class="btn btn-p" onclick="checkFill('fi5',[&quot;don't work&quot;,'do not work'],'fb-fi5','fill5')">Check ↵</button>
+      <button class="btn btn-g" onclick="resetFill('fi5','fb-fi5','fill5')">Reset</button>
+    </div>
+    <div class="fill-res" id="fb-fi5"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="fill6">
+    <div class="q-num">Q6 of 6</div>
+    <p class="fill-sent">__________ (she / manage) a team of engineers? (question form)</p>
+    <div class="fill-row">
+      <input class="fill-in" id="fi6" placeholder="Type your answer…" onkeydown="if(event.key==='Enter')checkFill('fi6',['does she manage'],'fb-fi6','fill6')">
+      <button class="btn btn-p" onclick="checkFill('fi6',['does she manage'],'fb-fi6','fill6')">Check ↵</button>
+      <button class="btn btn-g" onclick="resetFill('fi6','fb-fi6','fill6')">Reset</button>
+    </div>
+    <div class="fill-res" id="fb-fi6"></div>
+  </div>
+</div>
+
+<!-- ═══ S5: TRUE/FALSE ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">5</div>True or False — 5 Statements</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.22s">
+  <div class="card-hd">
+    <div class="card-icon">✅</div>
+    <div><div class="card-title">Is the Sentence Correct?</div><div class="card-sub">Cümle gramer açısından doğru mu yanlış mı?</div></div>
+  </div>
+
+  <div class="tf-row" id="tf1">
+    <div class="tf-sent"><em>"She go to work every day."</em><small>Is this sentence grammatically correct?</small></div>
+    <div>
+      <div class="tf-btns">
+        <button class="tf-btn t-btn" onclick="checkTF('tf1',this,false,'❌ False — She <em>goes</em> to work. 3rd person singular needs +s.')">True</button>
+        <button class="tf-btn f-btn" onclick="checkTF('tf1',this,true,'❌ False — She <em>goes</em> to work. 3rd person singular needs +s.')">False</button>
+      </div>
+      <div class="tf-note" id="tn-tf1"></div>
+    </div>
+  </div>
+
+  <div class="tf-row" id="tf2">
+    <div class="tf-sent"><em>"We use 'doesn't' with he / she / it."</em><small>Is this grammar rule correct?</small></div>
+    <div>
+      <div class="tf-btns">
+        <button class="tf-btn t-btn" onclick="checkTF('tf2',this,true,'✅ True — <em>Doesn\'t</em> = does + not → only for he / she / it.')">True</button>
+        <button class="tf-btn f-btn" onclick="checkTF('tf2',this,false,'✅ True — <em>Doesn\'t</em> = does + not → only for he / she / it.')">False</button>
+      </div>
+      <div class="tf-note" id="tn-tf2"></div>
+    </div>
+  </div>
+
+  <div class="tf-row" id="tf3">
+    <div class="tf-sent"><em>"Do he work here?"</em><small>Is this question formed correctly?</small></div>
+    <div>
+      <div class="tf-btns">
+        <button class="tf-btn t-btn" onclick="checkTF('tf3',this,false,'❌ False — Correct: <em>Does he work here?</em> Use Does for he/she/it.')">True</button>
+        <button class="tf-btn f-btn" onclick="checkTF('tf3',this,true,'❌ False — Correct: <em>Does he work here?</em> Use Does for he/she/it.')">False</button>
+      </div>
+      <div class="tf-note" id="tn-tf3"></div>
+    </div>
+  </div>
+
+  <div class="tf-row" id="tf4">
+    <div class="tf-sent"><em>"Have to" expresses necessity or obligation.</em><small>Is this definition correct?</small></div>
+    <div>
+      <div class="tf-btns">
+        <button class="tf-btn t-btn" onclick="checkTF('tf4',this,true,'✅ True — Have to = zorunluluk. She <em>has to</em> submit the report.')">True</button>
+        <button class="tf-btn f-btn" onclick="checkTF('tf4',this,false,'✅ True — Have to = zorunluluk. She <em>has to</em> submit the report.')">False</button>
+      </div>
+      <div class="tf-note" id="tn-tf4"></div>
+    </div>
+  </div>
+
+  <div class="tf-row" id="tf5">
+    <div class="tf-sent"><em>"They doesn't attend the morning meetings."</em><small>Is this sentence grammatically correct?</small></div>
+    <div>
+      <div class="tf-btns">
+        <button class="tf-btn t-btn" onclick="checkTF('tf5',this,false,'❌ False — They <em>don\'t</em> attend. "Doesn\'t" is only for he/she/it.')">True</button>
+        <button class="tf-btn f-btn" onclick="checkTF('tf5',this,true,'❌ False — They <em>don\'t</em> attend. "Doesn\'t" is only for he/she/it.')">False</button>
+      </div>
+      <div class="tf-note" id="tn-tf5"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ S6: SENTENCE BUILDER ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">6</div>Build the Sentence — 4 Exercises</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.24s">
+  <div class="card-hd">
+    <div class="card-icon">🧩</div>
+    <div><div class="card-title">Arrange the Words</div><div class="card-sub">Kelimelere tıkla — doğru sırayla cümleyi oluştur</div></div>
+  </div>
+
+  <div class="dd-block" id="dd1">
+    <div class="dd-lbl">🔢 Sentence 1 of 4 — Arrange into a correct sentence:</div>
+    <div class="wbank" id="wb1">
+      <div class="wtile" onclick="placeWord(this,'dz1','dd1')">She</div>
+      <div class="wtile" onclick="placeWord(this,'dz1','dd1')">has</div>
+      <div class="wtile" onclick="placeWord(this,'dz1','dd1')">to</div>
+      <div class="wtile" onclick="placeWord(this,'dz1','dd1')">attend</div>
+      <div class="wtile" onclick="placeWord(this,'dz1','dd1')">the</div>
+      <div class="wtile" onclick="placeWord(this,'dz1','dd1')">meeting</div>
+    </div>
+    <div class="dz" id="dz1"><span class="dz-ph">Click words above to build the sentence…</span></div>
+    <div class="dd-acts">
+      <button class="btn btn-p" onclick="checkDD('dz1','dd1',['She','has','to','attend','the','meeting'])">Check</button>
+      <button class="btn btn-g" onclick="resetDD('dz1','wb1','dd1')">Reset</button>
+    </div>
+    <div class="dd-fb" id="fb-dd1"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="dd-block" id="dd2">
+    <div class="dd-lbl">🔢 Sentence 2 of 4 — Arrange into a correct question:</div>
+    <div class="wbank" id="wb2">
+      <div class="wtile" onclick="placeWord(this,'dz2','dd2')">Does</div>
+      <div class="wtile" onclick="placeWord(this,'dz2','dd2')">he</div>
+      <div class="wtile" onclick="placeWord(this,'dz2','dd2')">work</div>
+      <div class="wtile" onclick="placeWord(this,'dz2','dd2')">on</div>
+      <div class="wtile" onclick="placeWord(this,'dz2','dd2')">Saturdays</div>
+      <div class="wtile" onclick="placeWord(this,'dz2','dd2')">?</div>
+    </div>
+    <div class="dz" id="dz2"><span class="dz-ph">Click words above to build the sentence…</span></div>
+    <div class="dd-acts">
+      <button class="btn btn-p" onclick="checkDD('dz2','dd2',['Does','he','work','on','Saturdays','?'])">Check</button>
+      <button class="btn btn-g" onclick="resetDD('dz2','wb2','dd2')">Reset</button>
+    </div>
+    <div class="dd-fb" id="fb-dd2"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="dd-block" id="dd3">
+    <div class="dd-lbl">🔢 Sentence 3 of 4 — Arrange into a negative sentence:</div>
+    <div class="wbank" id="wb3">
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">They</div>
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">don't</div>
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">have</div>
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">to</div>
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">submit</div>
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">reports</div>
+      <div class="wtile" onclick="placeWord(this,'dz3','dd3')">today</div>
+    </div>
+    <div class="dz" id="dz3"><span class="dz-ph">Click words above to build the sentence…</span></div>
+    <div class="dd-acts">
+      <button class="btn btn-p" onclick="checkDD('dz3','dd3',[&quot;They&quot;,&quot;don't&quot;,&quot;have&quot;,&quot;to&quot;,&quot;submit&quot;,&quot;reports&quot;,&quot;today&quot;])">Check</button>
+      <button class="btn btn-g" onclick="resetDD('dz3','wb3','dd3')">Reset</button>
+    </div>
+    <div class="dd-fb" id="fb-dd3"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="dd-block" id="dd4">
+    <div class="dd-lbl">🔢 Sentence 4 of 4 — Arrange with frequency adverb:</div>
+    <div class="wbank" id="wb4">
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">My</div>
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">colleague</div>
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">always</div>
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">checks</div>
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">the</div>
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">schedule</div>
+      <div class="wtile" onclick="placeWord(this,'dz4','dd4')">first</div>
+    </div>
+    <div class="dz" id="dz4"><span class="dz-ph">Click words above to build the sentence…</span></div>
+    <div class="dd-acts">
+      <button class="btn btn-p" onclick="checkDD('dz4','dd4',['My','colleague','always','checks','the','schedule','first'])">Check</button>
+      <button class="btn btn-g" onclick="resetDD('dz4','wb4','dd4')">Reset</button>
+    </div>
+    <div class="dd-fb" id="fb-dd4"></div>
+  </div>
+</div>
+
+<!-- ═══ S7: MATCHING ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">7</div>Word Matching — 7 Pairs</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.26s">
+  <div class="card-hd">
+    <div class="card-icon">🔗</div>
+    <div><div class="card-title">Match English ↔ Turkish</div><div class="card-sub">Sol taraftan kelime seç, sağ taraftan eşini bul</div></div>
+  </div>
+  <p class="match-inst">👉 Click a word on the left, then click its Turkish meaning on the right to match them.</p>
+  <div class="match-grid">
+    <div class="match-col">
+      <div class="match-col-lbl">🇬🇧 English</div>
+      <div class="mi" id="me1" onclick="selectMatch('en','me1','attend')"><div class="m-en">attend</div></div>
+      <div class="mi" id="me2" onclick="selectMatch('en','me2','deadline')"><div class="m-en">deadline</div></div>
+      <div class="mi" id="me3" onclick="selectMatch('en','me3','manage')"><div class="m-en">manage</div></div>
+      <div class="mi" id="me4" onclick="selectMatch('en','me4','submit')"><div class="m-en">submit</div></div>
+      <div class="mi" id="me5" onclick="selectMatch('en','me5','schedule')"><div class="m-en">schedule</div></div>
+      <div class="mi" id="me6" onclick="selectMatch('en','me6','colleague')"><div class="m-en">colleague</div></div>
+      <div class="mi" id="me7" onclick="selectMatch('en','me7','overtime')"><div class="m-en">overtime</div></div>
+    </div>
+    <div class="match-col">
+      <div class="match-col-lbl">🇹🇷 Türkçe</div>
+      <div class="mi" id="mt1" onclick="selectMatch('tr','mt1','manage')"><div class="m-tr">yönetmek</div></div>
+      <div class="mi" id="mt2" onclick="selectMatch('tr','mt2','schedule')"><div class="m-tr">program / takvim</div></div>
+      <div class="mi" id="mt3" onclick="selectMatch('tr','mt3','attend')"><div class="m-tr">katılmak</div></div>
+      <div class="mi" id="mt4" onclick="selectMatch('tr','mt4','overtime')"><div class="m-tr">fazla mesai</div></div>
+      <div class="mi" id="mt5" onclick="selectMatch('tr','mt5','deadline')"><div class="m-tr">son teslim tarihi</div></div>
+      <div class="mi" id="mt6" onclick="selectMatch('tr','mt6','submit')"><div class="m-tr">teslim etmek</div></div>
+      <div class="mi" id="mt7" onclick="selectMatch('tr','mt7','colleague')"><div class="m-tr">iş arkadaşı</div></div>
+    </div>
+  </div>
+  <div class="match-fb" id="match-fb"></div>
+  <div class="match-prog" id="match-prog">0 / 7 matched</div>
+</div>
+
+<!-- ═══ S8: READING ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">8</div>Reading Comprehension — 4 Questions</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.28s">
+  <div class="card-hd">
+    <div class="card-icon">📰</div>
+    <div><div class="card-title">Read &amp; Answer</div><div class="card-sub">Metni dikkatlice oku, soruları yanıtla</div></div>
+  </div>
+  <div class="passage">
+    <span class="pname">Sarah</span> is a nurse. She <strong>works</strong> at City Hospital. She <strong>has to</strong> work from Monday to Saturday. She <strong>doesn't</strong> work on Sundays — that is her day off. Every Friday, she <strong>has to</strong> submit a detailed patient report to her manager. She <strong>always attends</strong> a team briefing twice a week — on Tuesdays and Thursdays. Sometimes she <strong>has to</strong> work overtime when the hospital is very busy. Her colleague <strong>manages</strong> the night shift. Sarah <strong>usually</strong> checks the weekly schedule on Monday mornings before she starts work.
+  </div>
+
+  <div class="q-block" id="rc1">
+    <div class="q-num">Q1 of 4</div>
+    <p class="q-text">Where does Sarah work?</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('rc1',this,false,'The passage says she works at <em>City Hospital</em>.')"><span class="ch-l">A</span>At a school</button>
+      <button class="ch" onclick="checkMC('rc1',this,true,'The passage says she works at <em>City Hospital</em>.')"><span class="ch-l">B</span>At City Hospital</button>
+      <button class="ch" onclick="checkMC('rc1',this,false,'The passage says she works at <em>City Hospital</em>.')"><span class="ch-l">C</span>At a pharmacy</button>
+      <button class="ch" onclick="checkMC('rc1',this,false,'The passage says she works at <em>City Hospital</em>.')"><span class="ch-l">D</span>At a clinic</button>
+    </div>
+    <div class="q-fb" id="fb-rc1"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="rc2">
+    <div class="q-num">Q2 of 4</div>
+    <p class="q-text">Does Sarah work on Sundays?</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('rc2',this,false,'No — Sunday is her day off. She <em>doesn\'t</em> work on Sundays.')"><span class="ch-l">A</span>Yes, she does</button>
+      <button class="ch" onclick="checkMC('rc2',this,true,'No — Sunday is her day off. She <em>doesn\'t</em> work on Sundays.')"><span class="ch-l">B</span>No, she doesn't</button>
+      <button class="ch" onclick="checkMC('rc2',this,false,'No — Sunday is her day off. She <em>doesn\'t</em> work on Sundays.')"><span class="ch-l">C</span>Sometimes she does</button>
+      <button class="ch" onclick="checkMC('rc2',this,false,'No — Sunday is her day off. She <em>doesn\'t</em> work on Sundays.')"><span class="ch-l">D</span>Only in the morning</button>
+    </div>
+    <div class="q-fb" id="fb-rc2"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="rc3">
+    <div class="q-num">Q3 of 4</div>
+    <p class="q-text">What does Sarah have to submit every Friday?</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('rc3',this,false,'The text says she submits a <em>patient report</em> to her manager.')"><span class="ch-l">A</span>A schedule</button>
+      <button class="ch" onclick="checkMC('rc3',this,false,'The text says she submits a <em>patient report</em> to her manager.')"><span class="ch-l">B</span>A timesheet</button>
+      <button class="ch" onclick="checkMC('rc3',this,true,'The text says she submits a <em>patient report</em> to her manager.')"><span class="ch-l">C</span>A patient report</button>
+      <button class="ch" onclick="checkMC('rc3',this,false,'The text says she submits a <em>patient report</em> to her manager.')"><span class="ch-l">D</span>A weekly plan</button>
+    </div>
+    <div class="q-fb" id="fb-rc3"></div>
+  </div>
+  <div class="q-div"></div>
+
+  <div class="q-block" id="rc4">
+    <div class="q-num">Q4 of 4</div>
+    <p class="q-text">How often does Sarah attend team briefings?</p>
+    <div class="choices">
+      <button class="ch" onclick="checkMC('rc4',this,false,'The passage says <em>twice a week</em> — Tuesdays and Thursdays.')"><span class="ch-l">A</span>Once a week</button>
+      <button class="ch" onclick="checkMC('rc4',this,true,'The passage says <em>twice a week</em> — Tuesdays and Thursdays.')"><span class="ch-l">B</span>Twice a week</button>
+      <button class="ch" onclick="checkMC('rc4',this,false,'The passage says <em>twice a week</em> — Tuesdays and Thursdays.')"><span class="ch-l">C</span>Every day</button>
+      <button class="ch" onclick="checkMC('rc4',this,false,'The passage says <em>twice a week</em> — Tuesdays and Thursdays.')"><span class="ch-l">D</span>Three times a week</button>
+    </div>
+    <div class="q-fb" id="fb-rc4"></div>
+  </div>
+</div>
+
+<!-- ═══ S9: WRITING ═══ -->
+<div class="sec"><div class="sec-line"></div><div class="sec-text"><div class="sec-num">9</div>Writing Practice</div><div class="sec-line"></div></div>
+<div class="card" style="animation-delay:.3s">
+  <div class="card-hd">
+    <div class="card-icon">✍️</div>
+    <div><div class="card-title">Write About a Daily Routine</div><div class="card-sub">En az 5 cümle yaz — bugün öğrendiğin yapıları kullan!</div></div>
+  </div>
+  <div class="w-prompt">
+    <strong>📝 Task:</strong> Write <strong>5–8 sentences</strong> about your daily routine or someone you know (a friend, family member, or colleague).<br><br>
+    Use today's structures:<br>
+    • Present Simple (+s for he/she/it) &nbsp;·&nbsp; <strong>have to / has to</strong><br>
+    • <strong>don't / doesn't</strong> &nbsp;·&nbsp; Frequency: <em>always, usually, often, sometimes, never</em>
+  </div>
+  <div style="margin-bottom:9px;font-size:12px;color:#9a8060;font-weight:600;">💡 Click a chip to insert it:</div>
+  <div class="wchips">
+    <span class="wchip" onclick="insertChip('works')">works</span>
+    <span class="wchip" onclick="insertChip('goes')">goes</span>
+    <span class="wchip" onclick="insertChip('has to')">has to</span>
+    <span class="wchip" onclick="insertChip('have to')">have to</span>
+    <span class="wchip" onclick="insertChip(&quot;doesn't&quot;)">doesn't</span>
+    <span class="wchip" onclick="insertChip(&quot;don't&quot;)">don't</span>
+    <span class="wchip" onclick="insertChip('always')">always</span>
+    <span class="wchip" onclick="insertChip('usually')">usually</span>
+    <span class="wchip" onclick="insertChip('sometimes')">sometimes</span>
+    <span class="wchip" onclick="insertChip('never')">never</span>
+    <span class="wchip" onclick="insertChip('attends')">attends</span>
+    <span class="wchip" onclick="insertChip('submits')">submits</span>
+    <span class="wchip" onclick="insertChip('manages')">manages</span>
+    <span class="wchip" onclick="insertChip('every day')">every day</span>
+    <span class="wchip" onclick="insertChip('on weekends')">on weekends</span>
+  </div>
+  <textarea class="w-area" id="warea" style="margin-top:13px" placeholder="Start writing here… e.g.: My friend works at a school. She always has to arrive early. She doesn't work on Sundays…" oninput="countWords()"></textarea>
+  <div class="w-meta">
+    <div class="w-wc">Words: <span id="wc">0</span> <span style="color:#b0a080">/ min. 30</span></div>
+    <div style="display:flex;gap:8px">
+      <button class="btn btn-g" onclick="clearWriting()">Clear</button>
+      <button class="btn btn-p" onclick="submitWriting()">Submit ✓</button>
+    </div>
+  </div>
+  <div class="w-fb" id="wfb"></div>
+</div>
+
+<!-- FINISH -->
+<div class="fin">
+  <button class="btn-fin" onclick="finishLesson()">🎓 Finish Lesson &amp; See Results</button>
+</div>
+
+<!-- RESULT -->
+<div class="result" id="resultCard">
+  <div class="r-emoji" id="rEmoji">🎉</div>
+  <div class="r-title" id="rTitle">Well done!</div>
+  <div class="r-stars" id="rStars">⭐⭐⭐</div>
+  <div class="r-score" id="rScore"></div>
+  <div class="r-detail" id="rDetail"></div>
+  <div class="r-bd" id="rBD"></div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+// ── STATE ────────────────────────────────────────
+const TOTAL=28;
+const scores={};
+let totalDone=0;
+
+function markDone(id){
+  if(scores[id])return;
+  scores[id]=true;
+  totalDone=Object.values(scores).filter(Boolean).length;
+  updateNav();
+}
+function updateNav(){
+  const pct=(totalDone/TOTAL)*100;
+  document.getElementById('navBar').style.width=pct+'%';
+  document.getElementById('navTxt').textContent=totalDone+' / '+TOTAL;
+  document.getElementById('navPts').textContent=totalDone+' pts';
+}
+
+// ── VOCAB ────────────────────────────────────────
+let flipped=0;
+function flipCard(el){
+  if(!el.classList.contains('on')){
+    el.classList.add('on');
+    flipped++;
+    document.getElementById('vbarFill').style.width=(flipped/8*100)+'%';
+    document.getElementById('vocabTxt').textContent=flipped+' / 8 flipped';
+    if(flipped===8){markDone('vocab');document.getElementById('vocabTxt').textContent='✅ All 8 flipped! +1 pt';document.getElementById('vocabTxt').style.color='var(--green)';}
+  }else{el.classList.remove('on');}
+}
+
+// ── MULTIPLE CHOICE ──────────────────────────────
+const mcDone={};
+function checkMC(id,btn,ok,msg){
+  if(mcDone[id])return;
+  const btns=document.querySelectorAll('#'+id+' .ch');
+  const fb=document.getElementById('fb-'+id);
+  if(ok){
+    btn.classList.add('correct');
+    btns.forEach(b=>b.disabled=true);
+    fb.innerHTML='✅ '+msg;fb.className='q-fb ok';
+    mcDone[id]=true;markDone(id);
+  }else{
+    btn.classList.add('wrong','shake');
+    fb.innerHTML='❌ Not quite — try again!';fb.className='q-fb no';
+    setTimeout(()=>btn.classList.remove('wrong','shake'),900);
+  }
+}
+
+// ── FILL IN THE BLANK ────────────────────────────
+const fillDone={};
+function checkFill(inputId,accepted,fbId,blockId){
+  if(fillDone[blockId])return;
+  const inp=document.getElementById(inputId);
+  const fb=document.getElementById(fbId);
+  const val=inp.value.trim().toLowerCase();
+  if(val===''){fb.textContent='✏️ Please type your answer first.';fb.className='fill-res no';return;}
+  const ok=accepted.map(a=>a.toLowerCase()).includes(val);
+  if(ok){
+    inp.classList.remove('wrong');inp.classList.add('correct');
+    fb.innerHTML='✅ Perfect! <em>'+accepted[0]+'</em> is correct.';fb.className='fill-res ok';
+    fillDone[blockId]=true;markDone(blockId);
+  }else{
+    inp.classList.remove('correct');inp.classList.add('wrong','shake');
+    fb.innerHTML='❌ Not quite — check the grammar rule and try again!';fb.className='fill-res no';
+    setTimeout(()=>inp.classList.remove('shake'),500);
+  }
+}
+function resetFill(inputId,fbId,blockId){
+  const inp=document.getElementById(inputId);
+  inp.value='';inp.className='fill-in';
+  document.getElementById(fbId).textContent='';
+  delete fillDone[blockId];
+  if(scores[blockId]){delete scores[blockId];totalDone=Object.values(scores).filter(Boolean).length;updateNav();}
+}
+
+// ── TRUE/FALSE ───────────────────────────────────
+const tfDone={};
+function checkTF(id,btn,ok,msg){
+  if(tfDone[id])return;
+  const btns=document.querySelectorAll('#'+id+' .tf-btn');
+  const note=document.getElementById('tn-'+id);
+  if(ok){
+    btn.classList.add('correct');btns.forEach(b=>b.disabled=true);
+    note.innerHTML=msg;tfDone[id]=true;markDone(id);
+  }else{
+    btn.classList.add('wrong','shake');note.innerHTML=msg;
+    setTimeout(()=>btn.classList.remove('wrong','shake'),900);
+  }
+}
+
+// ── DRAG & DROP (click-to-place) ─────────────────
+const ddState={};const ddDone={};
+function placeWord(tile,dzId,blockId){
+  if(tile.classList.contains('used')||ddDone[blockId])return;
+  tile.classList.add('used');
+  if(!ddState[dzId])ddState[dzId]=[];
+  ddState[dzId].push(tile.textContent);
+  const dz=document.getElementById(dzId);
+  const ph=dz.querySelector('.dz-ph');if(ph)ph.remove();
+  const pw=document.createElement('div');
+  pw.className='pw';pw.textContent=tile.textContent;
+  pw.onclick=()=>removeWord(pw,tile,dzId,blockId);
+  dz.appendChild(pw);
+}
+function removeWord(pw,tile,dzId,blockId){
+  if(ddDone[blockId])return;
+  const arr=ddState[dzId]||[];
+  const idx=arr.indexOf(tile.textContent);
+  if(idx>-1)arr.splice(idx,1);
+  pw.remove();tile.classList.remove('used');
+  const dz=document.getElementById(dzId);
+  if(dz.children.length===0){const ph=document.createElement('span');ph.className='dz-ph';ph.textContent='Click words above to build the sentence…';dz.appendChild(ph);}
+}
+function checkDD(dzId,blockId,correct){
+  if(ddDone[blockId])return;
+  const arr=ddState[dzId]||[];
+  const dz=document.getElementById(dzId);
+  const fb=document.getElementById('fb-'+blockId);
+  if(arr.length===0){fb.textContent='🧩 Please place some words first!';fb.className='dd-fb no';return;}
+  const ok=arr.length===correct.length&&arr.every((w,i)=>w===correct[i]);
+  if(ok){
+    dz.classList.add('ok-z');fb.innerHTML='✅ Perfect sentence! Well done.';fb.className='dd-fb ok';
+    ddDone[blockId]=true;markDone(blockId);
+  }else{
+    dz.classList.add('no-z','shake');fb.innerHTML='❌ Not right — check the word order!';fb.className='dd-fb no';
+    setTimeout(()=>dz.classList.remove('no-z','shake'),1000);
+  }
+}
+function resetDD(dzId,wbId,blockId){
+  const dz=document.getElementById(dzId);
+  dz.innerHTML='<span class="dz-ph">Click words above to build the sentence…</span>';
+  dz.className='dz';ddState[dzId]=[];
+  document.getElementById(wbId).querySelectorAll('.wtile').forEach(t=>t.classList.remove('used'));
+  document.getElementById('fb-'+blockId).textContent='';
+  delete ddDone[blockId];
+  if(scores[blockId]){delete scores[blockId];totalDone=Object.values(scores).filter(Boolean).length;updateNav();}
+}
+
+// ── MATCHING ─────────────────────────────────────
+let mSelEn=null,mSelTr=null,mCount=0;
+function selectMatch(side,id,key){
+  const el=document.getElementById(id);
+  if(el.classList.contains('matched'))return;
+  if(side==='en'){
+    if(mSelEn){document.getElementById(mSelEn.id).classList.remove('sel');}
+    mSelEn={id,key};el.classList.add('sel');
+  }else{
+    if(mSelTr){document.getElementById(mSelTr.id).classList.remove('sel');}
+    mSelTr={id,key};el.classList.add('sel');
+  }
+  if(mSelEn&&mSelTr){
+    const eEl=document.getElementById(mSelEn.id);
+    const tEl=document.getElementById(mSelTr.id);
+    if(mSelEn.key===mSelTr.key){
+      eEl.classList.remove('sel');tEl.classList.remove('sel');
+      eEl.classList.add('matched');tEl.classList.add('matched');
+      mCount++;
+      document.getElementById('match-prog').textContent=mCount+' / 7 matched';
+      document.getElementById('match-fb').innerHTML='✅ Correct match!';
+      document.getElementById('match-fb').className='match-fb ok';
+      if(mCount===7){document.getElementById('match-fb').innerHTML='🎉 All 7 matched! Excellent! +1 pt';markDone('matching');}
+    }else{
+      eEl.classList.add('flash-no','shake');tEl.classList.add('flash-no','shake');
+      document.getElementById('match-fb').innerHTML='❌ Not a match — try again!';
+      document.getElementById('match-fb').className='match-fb no';
+      setTimeout(()=>{eEl.classList.remove('flash-no','shake','sel');tEl.classList.remove('flash-no','shake','sel');},800);
+    }
+    mSelEn=null;mSelTr=null;
+  }
+}
+
+// ── WRITING ──────────────────────────────────────
+let writingDone=false;
+function countWords(){
+  const t=document.getElementById('warea').value.trim();
+  document.getElementById('wc').textContent=t===''?0:t.split(/\s+/).length;
+}
+function insertChip(word){
+  const ta=document.getElementById('warea');
+  const pos=ta.selectionStart;
+  const before=ta.value.substring(0,pos);
+  const after=ta.value.substring(pos);
+  const sp=(before.length>0&&!before.endsWith(' '))?'  ':' ';
+  ta.value=before+sp+word+' '+after;
+  ta.focus();countWords();
+}
+function clearWriting(){
+  document.getElementById('warea').value='';
+  document.getElementById('wc').textContent='0';
+  document.getElementById('wfb').textContent='';
+  writingDone=false;
+  if(scores['writing']){delete scores['writing'];totalDone=Object.values(scores).filter(Boolean).length;updateNav();}
+}
+function submitWriting(){
+  const txt=document.getElementById('warea').value.trim();
+  const wc=txt===''?0:txt.split(/\s+/).length;
+  const fb=document.getElementById('wfb');
+  if(wc<10){fb.textContent='✏️ Please write at least 5 sentences (min. 30 words).';fb.className='w-fb no';return;}
+  const lower=txt.toLowerCase();
+  const has3rd=/\b(works|goes|manages|attends|submits|checks|has to)\b/.test(lower);
+  const hasNeg=/\b(doesn't|don't|does not|do not)\b/.test(lower);
+  const hasFreq=/\b(always|usually|often|sometimes|never)\b/.test(lower);
+  const tips=[];
+  if(!has3rd)tips.push('try adding a 3rd person verb (works, goes…)');
+  if(!hasNeg)tips.push("try using doesn't or don't");
+  if(!hasFreq)tips.push('try using always / usually / sometimes');
+  if(tips.length===0){fb.innerHTML='✅ Excellent work! Great use of today\'s grammar structures.';}
+  else{fb.innerHTML='👍 Good start! Tip: '+tips.join('; ')+'.';}
+  fb.className='w-fb ok';
+  if(!writingDone){writingDone=true;markDone('writing');}
+}
+
+// ── FINISH ───────────────────────────────────────
+function finishLesson(){
+  const card=document.getElementById('resultCard');
+  card.classList.add('show');
+  card.scrollIntoView({behavior:'smooth',block:'center'});
+  const pct=Math.round((totalDone/TOTAL)*100);
+  let emoji='🌱',title='Keep going!',stars='⭐';
+  if(pct>=90){emoji='🏆';title='Outstanding, Ali Osman!';stars='⭐⭐⭐⭐⭐';}
+  else if(pct>=75){emoji='🎉';title='Great job, Ali Osman!';stars='⭐⭐⭐⭐';}
+  else if(pct>=50){emoji='💪';title='Good effort, Ali Osman!';stars='⭐⭐⭐';}
+  else if(pct>=25){emoji='📚';title='Keep going, Ali Osman!';stars='⭐⭐';}
+  document.getElementById('rEmoji').textContent=emoji;
+  document.getElementById('rTitle').textContent=title;
+  document.getElementById('rStars').textContent=stars;
+  document.getElementById('rScore').innerHTML='Score: <strong>'+totalDone+' / '+TOTAL+'</strong> points &nbsp;('+pct+'%)';
+  document.getElementById('rDetail').innerHTML='Lesson: <b>Present Simple + Have To</b> · Level 3 &nbsp;·&nbsp; 🤎 Teacher Benny';
+  const sections=[
+    {lbl:'Vocab',ids:['vocab'],max:1},
+    {lbl:'MC (7)',ids:['mc1','mc2','mc3','mc4','mc5','mc6','mc7'],max:7},
+    {lbl:'Fill (6)',ids:['fill1','fill2','fill3','fill4','fill5','fill6'],max:6},
+    {lbl:'T/F (5)',ids:['tf1','tf2','tf3','tf4','tf5'],max:5},
+    {lbl:'Sentences',ids:['dd1','dd2','dd3','dd4'],max:4},
+    {lbl:'Matching',ids:['matching'],max:1},
+    {lbl:'Reading',ids:['rc1','rc2','rc3','rc4'],max:4},
+    {lbl:'Writing',ids:['writing'],max:1},
+  ];
+  const bd=document.getElementById('rBD');bd.innerHTML='';
+  sections.forEach(s=>{
+    const got=s.ids.filter(id=>scores[id]).length;
+    const d=document.createElement('div');d.className='r-bk';
+    d.innerHTML='<div class="r-bk-n">'+got+'/'+s.max+'</div><div class="r-bk-l">'+s.lbl+'</div>';
+    bd.appendChild(d);
+  });
+}
+</script>
+</body>
+</html>
